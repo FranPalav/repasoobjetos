@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Franco\\source\\repos\\RepasoObjetos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC5F7D4E-17EA-44D1-8AD0-23F91D0D535E}|RepasoObjetos\\RepasoObjetos.csproj|c:\\users\\franco\\source\\repos\\repasoobjetos\\repasoobjetos\\iprecio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC5F7D4E-17EA-44D1-8AD0-23F91D0D535E}|RepasoObjetos\\RepasoObjetos.csproj|solutionrelative:repasoobjetos\\iprecio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC5F7D4E-17EA-44D1-8AD0-23F91D0D535E}|RepasoObjetos\\RepasoObjetos.csproj|c:\\users\\franco\\source\\repos\\repasoobjetos\\repasoobjetos\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC5F7D4E-17EA-44D1-8AD0-23F91D0D535E}|RepasoObjetos\\RepasoObjetos.csproj|solutionrelative:repasoobjetos\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC5F7D4E-17EA-44D1-8AD0-23F91D0D535E}|RepasoObjetos\\RepasoObjetos.csproj|c:\\users\\franco\\source\\repos\\repasoobjetos\\repasoobjetos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC5F7D4E-17EA-44D1-8AD0-23F91D0D535E}|RepasoObjetos\\RepasoObjetos.csproj|solutionrelative:repasoobjetos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IPrecio.cs",
+              "DocumentMoniker": "C:\\Users\\Franco\\source\\repos\\RepasoObjetos\\RepasoObjetos\\IPrecio.cs",
+              "RelativeDocumentMoniker": "RepasoObjetos\\IPrecio.cs",
+              "ToolTip": "C:\\Users\\Franco\\source\\repos\\RepasoObjetos\\RepasoObjetos\\IPrecio.cs",
+              "RelativeToolTip": "RepasoObjetos\\IPrecio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T15:21:09.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Franco\\source\\repos\\RepasoObjetos\\RepasoObjetos\\Producto.cs",
+              "RelativeDocumentMoniker": "RepasoObjetos\\Producto.cs",
+              "ToolTip": "C:\\Users\\Franco\\source\\repos\\RepasoObjetos\\RepasoObjetos\\Producto.cs",
+              "RelativeToolTip": "RepasoObjetos\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T15:21:07.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Franco\\source\\repos\\RepasoObjetos\\RepasoObjetos\\Program.cs",
+              "RelativeDocumentMoniker": "RepasoObjetos\\Program.cs",
+              "ToolTip": "C:\\Users\\Franco\\source\\repos\\RepasoObjetos\\RepasoObjetos\\Program.cs",
+              "RelativeToolTip": "RepasoObjetos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T13:49:49.387Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
